@@ -1,0 +1,53 @@
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.main-content {
+    min-height: 500px;
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.list-group-item-action {
+    transition: all 0.2s ease;
+}
+
+.list-group-item-action:hover {
+    transform: translateX(5px);
+}
+
+footer .alert {
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+    
+    .carousel-caption h5 {
+        font-size: 1rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.8rem;
+    }
+}
+
+.table img {
+    object-fit: cover;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
